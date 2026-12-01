@@ -1,0 +1,3 @@
+# Rebocap motion capture receiver, USB and CDC ACM modes.
+SUBSYSTEM=="usb", ATTR{idVendor}=="248a", ATTR{idProduct}=="8002", GROUP="dialout", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="248a", ATTRS{idProduct}=="8002", GROUP="dialout", MODE="0660", TAG+="uaccess"

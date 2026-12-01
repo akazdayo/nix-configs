@@ -54,13 +54,15 @@ in
     ../../modules/nixos/steam.nix
     ../../modules/nixos/gamemode.nix
     ../../modules/nixos/wivrn.nix
-    inputs.rebocap.nixosModules.default
   ];
 
-  programs.rebocap.enable = true;
-  programs.rebocap.package = inputs.rebocap.packages.${hostMeta.system}.default.override {
-    inherit (pkgs) wineWow64Packages;
-  };
+  nixpkgs.overlays = [
+    (final: _: {
+      rebocap = final.callPackage ../../pkgs/rebocap/package.nix { };
+    })
+  ];
+  environment.systemPackages = [ pkgs.rebocap ];
+  services.udev.packages = [ pkgs.rebocap ];
   services.bootvine.enable = true;
   #services.repro2-sender = {
   #enable = true;

@@ -76,10 +76,6 @@
       url = "github:akazdayo/proton-nix";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    rebocap = {
-      url = "github:akazdayo/rebocap-linux";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     nixos-wsl = {
       url = "github:nix-community/NixOS-WSL";
       inputs.nixpkgs.follows = "nixpkgs";

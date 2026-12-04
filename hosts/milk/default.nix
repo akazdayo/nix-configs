@@ -13,7 +13,6 @@ in
   imports = [
     ./hardware-configuration.nix
     inputs.lanzaboote.nixosModules.lanzaboote
-    inputs.bootvine.nixosModules.default
     inputs.sops-nix.nixosModules.default
     inputs.nix-flatpak.nixosModules.nix-flatpak
     inputs.repro2.nixosModules.default
@@ -63,7 +62,6 @@ in
   ];
   environment.systemPackages = [ pkgs.rebocap ];
   services.udev.packages = [ pkgs.rebocap ];
-  services.bootvine.enable = true;
   #services.repro2-sender = {
   #enable = true;
   #registryUrl = "https://repro2-test-server.tail07452a.ts.net:8443/";
@@ -166,16 +164,6 @@ in
           fsType = "ext4";
           options = [
             "rw"
-            "nofail"
-          ];
-        };
-        windows = {
-          mountPoint = "/mnt/windows";
-          device = "/dev/disk/by-uuid/9660FCA060FC886F";
-          fsType = "ntfs";
-          options = [
-            "rw"
-            "uid=1000"
             "nofail"
           ];
         };

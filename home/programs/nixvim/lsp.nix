@@ -1,11 +1,30 @@
-{ pkgs, ... }:
+{
+  hostMeta,
+  pkgs,
+  ...
+}:
+let
+  flake = "(builtins.getFlake ${builtins.toJSON hostMeta.flakeRoot})";
+  hostConfigurations =
+    if hostMeta.platform == "darwin" then "darwinConfigurations" else "nixosConfigurations";
+  hostOptions = "${flake}.${hostConfigurations}.${builtins.toJSON hostMeta.hostName}.options";
+in
 {
   programs.nixvim = {
     # LSP設定
     plugins.lsp = {
       enable = true;
       servers = {
-        nixd.enable = true;
+        nixd = {
+          enable = true;
+          settings = {
+            nixpkgs.expr = "import ${flake}.inputs.nixpkgs { }";
+            options = {
+              ${hostMeta.platform}.expr = hostOptions;
+              home-manager.expr = "${hostOptions}.home-manager.users.type.getSubOptions [ ]";
+            };
+          };
+        };
         nushell.enable = true;
         vtsls.enable = true;
         vue_ls = {

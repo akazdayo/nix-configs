@@ -8,7 +8,7 @@
         "Noto Sans CJK JP"
       ];
       gtk-titlebar = false;
-      background-opacity = 0.7;
+      background-opacity = 0.9;
     };
   };
 }

@@ -21,6 +21,7 @@
 
     programs.vicinae = {
       enable = true;
+      enableFirefoxIntegration = false;
       systemd.enable = true;
       systemd.target = "labwc-session.target";
     };

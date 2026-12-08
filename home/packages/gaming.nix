@@ -5,6 +5,7 @@
       (prismlauncher.override {
         jdks = [
           jdk25
+          jdk21
         ];
       })
       osu-lazer-bin

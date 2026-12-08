@@ -25,8 +25,6 @@ in
         showStartupLaunchMessage = false;
         showDesktopNotification = true;
         showAbortNotification = false;
-        useGrimAdapter = true;
-        disabledGrimWarning = true;
       };
     };
   };

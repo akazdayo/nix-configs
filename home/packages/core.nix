@@ -11,6 +11,10 @@ let
   isLinux = pkgs.stdenv.isLinux;
 in
 {
+  xdg.configFile."iets/iets.toml".text = ''
+    build-gc-root = false
+  '';
+
   home.packages =
     (with pkgs; [
       comma

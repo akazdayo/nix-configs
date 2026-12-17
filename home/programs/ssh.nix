@@ -17,7 +17,7 @@
         IdentitiesOnly = "yes";
       };
     }
-    // lib.optionalAttrs pkgs.stdenv.isDarwin {
+    // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
       "*" = {
         header = "Host *";
         IdentityFile = "~/.ssh/id_ed25519_sk_rk";

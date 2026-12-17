@@ -27,12 +27,12 @@
       gpg = {
         format = "ssh";
       }
-      // lib.optionalAttrs pkgs.stdenv.isDarwin {
+      // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
         ssh = {
           program = "/opt/homebrew/bin/ssh-keygen";
         };
       };
-      core = lib.optionalAttrs pkgs.stdenv.isDarwin {
+      core = lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
         sshCommand = "/opt/homebrew/bin/ssh";
       };
     };

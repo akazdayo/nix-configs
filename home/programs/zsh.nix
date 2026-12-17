@@ -21,7 +21,7 @@
       NIX_SSL_CERT_FILE = "/etc/ssl/certs/ca-certificates.crt";
     };
 
-    profileExtra = lib.optionalString pkgs.stdenv.isDarwin ''
+    profileExtra = lib.optionalString pkgs.stdenv.hostPlatform.isDarwin ''
       if [[ -d /opt/homebrew/bin ]]; then
         path=(/opt/homebrew/bin "$path[@]")
       fi
@@ -57,7 +57,7 @@
   programs.direnv = {
     enable = true;
     package =
-      if pkgs.stdenv.isDarwin then
+      if pkgs.stdenv.hostPlatform.isDarwin then
         pkgs.direnv.overrideAttrs (_: {
           doCheck = false;
         })

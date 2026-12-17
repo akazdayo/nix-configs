@@ -14,8 +14,8 @@ in
     ];
 
     extraPackages =
-      lib.optionals pkgs.stdenv.isLinux [ pkgs.fcitx5 ]
-      ++ lib.optionals pkgs.stdenv.isDarwin [ pkgs.macism ];
+      lib.optionals pkgs.stdenv.hostPlatform.isLinux [ pkgs.fcitx5 ]
+      ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [ pkgs.macism ];
 
     extraConfigLua = ''
       require("im_select").setup({

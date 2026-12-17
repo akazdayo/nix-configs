@@ -8,7 +8,7 @@
 }:
 let
   isDesktop = hostMeta.platform == "nixos" && hostMeta.role == "desktop";
-  isLinux = pkgs.stdenv.isLinux;
+  isLinux = pkgs.stdenv.hostPlatform.isLinux;
 in
 {
   xdg.configFile."iets/iets.toml".text = ''

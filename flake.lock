@@ -57,11 +57,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797541480,
-        "narHash": "sha256-FO7B9+9SkzRv/tT1tbsBa2zk5147TWks6GxHTJLKdX0=",
+        "lastModified": 1797618443,
+        "narHash": "sha256-0WM57l1X6TbZId1gcHAJBOukdHoNvUff7RO5N0V+H6c=",
         "owner": "ilysenko",
         "repo": "codex-desktop-linux",
-        "rev": "d39f7b22353799fb0631f4ead52c3e87f44ab89f",
+        "rev": "9bca8d711f5bdbc52c86fc44ef1ae7a4d1577e6a",
         "type": "github"
       },
       "original": {
@@ -118,11 +118,11 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1797529655,
-        "narHash": "sha256-FTV+E5s+ALz3SUqlWFvwTxNTUHB/jwEV8uRIsdCrEcQ=",
+        "lastModified": 1797621214,
+        "narHash": "sha256-83b/9FNZjseoJp8Ova+v8dOrYs/T1B1F62QPe3VaFnE=",
         "owner": "duxlabs-dev",
         "repo": "dux-qml-common",
-        "rev": "cddb8adeba11c4a37baba41ac57869d9c04ac1b5",
+        "rev": "e34fbea8972dfa64049ffc4cfd009d94cde0ee9e",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797534298,
-        "narHash": "sha256-vHWpgtvhaxzwcLhjJ9/ZbW0zItfP4W5VfXVxheklPmw=",
+        "lastModified": 1797622960,
+        "narHash": "sha256-fZ/ghRDW7DhYP9y4jI8hvlNP8E4q0AAnp2XG+VDycrc=",
         "owner": "duxlabs-dev",
         "repo": "dux-shell",
-        "rev": "83d492c64041e891cecec09d661da70e71d00f93",
+        "rev": "52f8e6d44ec9b71078787df55e31fa548709e003",
         "type": "github"
       },
       "original": {
@@ -163,11 +163,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797521179,
-        "narHash": "sha256-Zl9+THwi/OaNczXUB6iqhucz+guW5Nqohd12bpXs9H0=",
+        "lastModified": 1797621930,
+        "narHash": "sha256-ga7RRl7UNim7U1njkKj+go7AUKtOcBIGhhi5tOse1xA=",
         "owner": "duxlabs-dev",
         "repo": "dux-qt-runtime",
-        "rev": "3c2ea91334bbedbcc900376b1188d7a99b331ed3",
+        "rev": "f87837a7af6e4307d8e806c6887276d23563dd79",
         "type": "github"
       },
       "original": {
@@ -309,11 +309,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797499535,
-        "narHash": "sha256-OOuIG3z2opCga47+/GvUKIxi47Xdslk0OCxGDE6A5ng=",
+        "lastModified": 1797631148,
+        "narHash": "sha256-cZPEolQTyWfSDkPBiGabnE3dWw7KsWiCX39c8V3HKvk=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "51bc9304396d3db61783985de641b2b02ab02ff0",
+        "rev": "5d530c2d34fbaeb586fa426147423f66966a2048",
         "type": "github"
       },
       "original": {
@@ -397,11 +397,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1797499250,
-        "narHash": "sha256-Ok2HCXOsiHl3UUceh8AZQFVYEk6N9x+XtvEjAAg00S4=",
+        "lastModified": 1797639574,
+        "narHash": "sha256-MWnCEaabOzZxGw6F9aQaYo8qCu388Z7U/C6xw9rp1FE=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "9a7d0a883d1da85d420eb58839fba7b857b213c7",
+        "rev": "b7486517f6ef1b14625c1a2aca64c7a4b7af5898",
         "type": "github"
       },
       "original": {
@@ -562,11 +562,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797547048,
-        "narHash": "sha256-fZ+PYHkKYtkPn10XNxlVYh6Zdl2kbsWQeccfJKEp4Ns=",
+        "lastModified": 1797630277,
+        "narHash": "sha256-XxGHhwanUeKB9OISV7sD/wpxf/9VlK4I/mIZHasafo8=",
         "owner": "noctalia-dev",
         "repo": "noctalia-shell",
-        "rev": "0018fbb1cc287f9d1a96d5e678b6e97db536d99b",
+        "rev": "c72e80d267182fa1db79b044cdcaaa4f8478c83c",
         "type": "github"
       },
       "original": {
@@ -736,11 +736,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797495327,
-        "narHash": "sha256-iaVY4RPGul5aSYu0UtdPH+7OBt6kWplOWlSSPeeyqc0=",
+        "lastModified": 1797580610,
+        "narHash": "sha256-yTvztENzFoHl44aZNdsOdNxVQ5RQfOhcO7C7+hGAviA=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "d7247da512f137bc56f529511a0fea50ec0b37b3",
+        "rev": "7fa794cf6ea35b7d64455be9972fdd967d5748d5",
         "type": "github"
       },
       "original": {
@@ -880,11 +880,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797556629,
-        "narHash": "sha256-orxftB6R2Y8RGMtcNyvl6rDz81o6MlTXODvMnaL+CqM=",
+        "lastModified": 1797605202,
+        "narHash": "sha256-N9EsT9fDfc4i9XtcPgtedXXsgvvCHXayUJEZDqlxlEQ=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "39d32b6d85a017ded83395cf74b350c4589cdf1b",
+        "rev": "2e27449e3ca1550adde849956ac91284d6c13a1b",
         "type": "github"
       },
       "original": {
